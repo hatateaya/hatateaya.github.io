@@ -52,6 +52,10 @@ Remi 的 Blog。link: <https://blog.remiki.ren>
 
 8点、Classroom见. <https://www.ventusuta.com/>
 
+- 翕然的 blog
+
+是翕然老师的博客喵！ <https://ruthsame.github.io/>
+
 - 北雁书的文章储存库
 
 Saurica 老师！ <https://sauri.ca/>
