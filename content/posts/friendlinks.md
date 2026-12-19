@@ -10,19 +10,19 @@ type: post
 
 - A Moment's Rest
 
-AMoment 的 Blog。link: <https://a-moment096.github.io>
+AMoment 的 Blog。link: <https://a-moment096.github.io/>
 
 - Ameyama Mio's Blog
 
-aka, anyneko. link: <https://aneko.moe>
+aka, anyneko. link: <https://aneko.moe/>
 
 - Smilewei
 
-aka, 围笑 or 山猫猫. link <https://sssssmilewei.github.io>
+aka, 围笑 or 山猫猫. link <https://sssssmilewei.github.io/>
 
 - 北雁云依
 
-link: <https://blog.yunyi.beiyan.us>
+link: <https://blog.yunyi.beiyan.us/>
 
 - Estla 山前
 
@@ -32,30 +32,18 @@ link: <https://blog.yunyi.beiyan.us>
 
 我们终将在没有黑暗的地方相遇. link: <https://misncandy.moe/>
 
-- Pivot of Winslow
-
-神圣的网络将你我连线在一起。link: <https://winsloweric.com>
-
 - Remik1r3n Blog
 
-Remi 的 Blog。link: <https://blog.remiki.ren>
+Remi 的 Blog。link: <https://blog.remiki.ren/>
 
 - Rikkaの小小窝
 
-早上好哦(つω`*)～☆ link: <https://rikka.im>
+早上好哦(つω`*)～☆ link: <https://rikka.im/>
 
 - 银杏树之下
 
-银杏树之下，躺着一位叫「雨山秋」的孩子。link: <https://aki.cat>
-
-- Ventus Uta
-
-8点、Classroom见. <https://www.ventusuta.com/>
+银杏树之下，躺着一位叫「雨山秋」的孩子。link: <https://aki.cat/>
 
 - 翕然的 blog
 
 是翕然老师的博客喵！ <https://ruthsame.github.io/>
-
-- 北雁书的文章储存库
-
-Saurica 老师！ <https://sauri.ca/>
