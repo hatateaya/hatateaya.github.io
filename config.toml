@@ -1,8 +1,8 @@
 baseurl = "https://ganlanc.at"
-title = "橄榄菜的博客"
+title = "文羽立的博客"
 theme = "charaka"
 copyright = "Copyright (C) Hatate Aya 2022-2026 & Licensed on CC-BY-SA 4.0 International"
-disqusShortname = "橄榄菜的博客"
+disqusShortname = "文羽立"
 relativeURLs = true
 preserveTaxonomyNames = true
 
@@ -10,7 +10,7 @@ preserveTaxonomyNames = true
 googleAnalytics = ""
 
 [author]
-  name = "橄榄菜 / 文羽立"
+  name = "文羽立"
   homepage = "https://ganlanc.at"
 
 [params.highlight]
